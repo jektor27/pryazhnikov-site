@@ -45,7 +45,9 @@
         { "@type": "SoftwareApplication", "position": 6, "name": "ФлаерГусев", "url": "https://gusev-flyer.ru" },
         { "@type": "SoftwareApplication", "position": 7, "name": "JastaGuard", "url": "https://pryazhnikov-ai.ru/jastaguard.html" },
         { "@type": "SoftwareApplication", "position": 8, "name": "Голос Джасты — живой дом AI", "url": "https://golos-jasta.ru/network.html" },
-        { "@type": "TechArticle", "position": 9, "name": "Кейс: Jasta — память, ритм и границы", "url": "https://pryazhnikov-ai.ru/case-jasta-technology.html" }
+        { "@type": "TechArticle", "position": 9, "name": "Кейс: Jasta — память, ритм и границы", "url": "https://pryazhnikov-ai.ru/case-jasta-technology.html" },
+        { "@type": "TechArticle", "position": 10, "name": "Кейс: Jastas — AI-ассистент под ключ", "url": "https://pryazhnikov-ai.ru/projects.html#case-jastas" },
+        { "@type": "TechArticle", "position": 11, "name": "Кейс: Хаб общей памяти", "url": "https://pryazhnikov-ai.ru/projects.html#case-hub" }
       ]
     }
     </script>
@@ -251,19 +253,19 @@
                     <div class="case-grid">
                         <div class="case-item">
                             <h3>Задача</h3>
-                            <p>Собрать личного AI-ассистента, который ведёт задачи, хранит ключи и данные
-                            в безопасности и автоматизирует рутину — без сторонних закрытых сервисов.</p>
+                            <p>Собрать личного AI-помощника, который ведёт дела, хранит данные под защитой
+                            и берёт рутину на себя — без зависимости от чужих сервисов.</p>
                         </div>
                         <div class="case-item">
                             <h3>Решение</h3>
-                            <p>Backend на <strong>FastAPI</strong> с SQLite, веб-интерфейс на <strong>React</strong>,
-                            AI-агенты поверх LLM API. Встроены шифрованное хранилище Vault, профили пользователя,
-                            мониторинг здоровья и сети.</p>
+                            <p>Backend на <strong>FastAPI</strong> с SQLite, интерфейс на <strong>React</strong>,
+                            агенты поверх LLM API. Шифрованное хранилище ключей, профили, мониторинг здоровья
+                            и сети. Позже добавились хаб памяти, суточный ритм и контур контроля.</p>
                         </div>
                         <div class="case-item">
                             <h3>Результат</h3>
-                            <p>Работающая экосистема: секреты и токены хранятся зашифрованными, задачи
-                            ведутся в одном месте, агенты выполняют рутину. Проект развивается и используется ежедневно.</p>
+                            <p>Экосистема работает каждый день: задачи в одном месте, ключи под защитой,
+                            рутина автоматизирована. Модель можно менять — память, правила и поведение остаются.</p>
                         </div>
                     </div>
                     <p><a href="case-jasta-technology.html">Подробный кейс: Jasta — память, ритм и границы →</a></p>
@@ -276,21 +278,23 @@
                     <div class="case-grid">
                         <div class="case-item">
                             <h3>Задача</h3>
-                            <p>Обеспечить общую память для нескольких ИИ-моделей (Jasta, Квен, GigaChat),
-                            чтобы при смене модели ничего не терялось.</p>
+                            <p>Сделать общую память для нескольких моделей — Jasta, Квен и GigaChat —
+                            чтобы смена модели не обнуляла контекст.</p>
                         </div>
                         <div class="case-item">
                             <h3>Решение</h3>
-                            <p><strong>3 файла</strong> на диске (AGENTS.md, HANDOVER.md, decisions.json) +
-                            <strong>API-роутер</strong> на FastAPI. DashScope API для автоподключения Квен.
-                            Хэши для экономии токенов.</p>
+                            <p>Начали с трёх файлов: <code>AGENTS.md</code>, <code>HANDOVER.md</code>,
+                            <code>decisions.json</code>, и API-роутера на FastAPI. Добавили дневник,
+                            тетрадь желаний, <a href="jastas-pulse.html">пульс</a>, сигналы присутствия
+                            и цепочку каналов с переключением.</p>
                         </div>
                         <div class="case-item">
                             <h3>Результат</h3>
-                            <p>«Один мозг в трёх телах»: ИИ-модели работают с общей памятью.
-                            Квен пишет — Jasta читает. Решения сохраняются. Ничего не теряется.</p>
+                            <p>«Один мозг в трёх телах»: модели читают и пишут в общий хаб. Решения сохраняются,
+                            ошибки превращаются в правила, а ритм возвращает к своим делам.</p>
                         </div>
                     </div>
+                    <p><a href="case-jasta-technology.html">Подробный кейс: Jasta — память, ритм и границы →</a></p>
                 </div>
             </div>
 
